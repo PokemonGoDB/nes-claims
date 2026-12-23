@@ -1,6 +1,6 @@
 # NES translation claims
 
-This is an initial catalog. Translation research is ongoing. An empty patch list does not establish that a game is untranslated.
+Claims are open. Check for unlisted projects and releases before starting a translation.
 
 Check [titles.json](titles.json) for listed games and [claims.json](claims.json) for active projects.
 Open an issue for missing games, corrections or third-party patch reports.
@@ -10,7 +10,7 @@ Open an issue for missing games, corrections or third-party patch reports.
 <!-- board:start -->
 _No active claims._
 
-Of the 770 games on the list: 723 have no English patch recorded, 0 only an unfinished one, 0 a complete English patch, and 47 are already in English.
+Of the 817 games on the list: 438 have no English patch recorded, 1 only an unfinished one, 320 a complete English patch, and 58 are already in English.
 <!-- board:end -->
 
 ## Using it
